@@ -1,0 +1,27 @@
+Give execute permission:
+	chmod +x "/home/jerico/DSR Mail Sender/senddsr.sh"
+
+Create the terminal command senddsr:
+	nano ~/.bashrc
+	alias senddsr='/home/jerico/DSR Mail Sender/senddsr.sh'
+	source ~/.bashrc
+
+Test:
+	senddsr
+
+
+dsr_tasks.csv:
+Task,Status,Time
+The login credentials for KFON-DC user,c,1hr
+Corporate location shifted,c,1hr
+Updated ticket category,c,2hr
+Updated mobile numbers,c,2hr
+Monitored SLA's,p,2hr
+
+SCRIPT:
+nano ~/.bashrc
+
+ADD PASSOWRD:
+echo 'export MAIL_PASS="JericoMani@123"' >> ~/.bashrc
+source ~/.bashrc
+
